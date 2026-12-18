@@ -16,6 +16,7 @@ Code release in preparation.
 
 | Project | What it does | Stack |
 |---|---|---|
+| [rental-lifecycle-model](https://github.com/igorkurts/rental-lifecycle-model) | Transaction audit, Bayesian lifecycle inference, and 90-day occupancy forecasting with synthetic data | Python, NumPy, SciPy, Numba |
 | [bayesian-churn-lasso](https://github.com/igorkurts/bayesian-churn-lasso) | Bayesian logistic regression with LASSO priors on artificial telecom churn data ([analysis](https://igorkurts.github.io/bayesian-churn-lasso/)) | R, Stan, R Markdown |
 | [MLP_hidden_layers](https://github.com/igorkurts/MLP_hidden_layers) | Multilayer perceptron built from scratch to explore decision regions and hidden-layer geometry | Python, NumPy |
 
